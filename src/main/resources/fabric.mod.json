@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "kiffhub-essentials",
+	"version": "${version}",
+	"name": "KiffHub Essentials",
+	"description": "This mod adds functions to my Server",
+	"authors": [
+		"KiffKatze"
+	],
+	"contact": {
+		"homepage": "https://kiffhub.de/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/kiffhub-essentials/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"kiffhub.essentials.KiffHubEssentials"
+		],
+		"client": [
+			"kiffhub.essentials.KiffHubEssentialsClient"
+		]
+	},
+	"mixins": [
+		"kiffhub-essentials.mixins.json",
+		{
+			"config": "kiffhub-essentials.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
